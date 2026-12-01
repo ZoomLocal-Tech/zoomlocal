@@ -3,6 +3,86 @@
 
 export const POSTS = [
   {
+    slug: 'google-review-for-wrong-business',
+    title: 'Someone Left a Google Review Meant for Another Business? What You Can Do',
+    seoTitle: 'Google Review for the Wrong Business: How to Get It Removed (2026)',
+    description:
+      'A review on your Google profile that is clearly about another shop or clinic: what Google\'s policy says, how to report it, and what to reply meanwhile.',
+    date: '2026-12-01',
+    author: 'ZoomLocal',
+    readingTime: '4 min',
+    tags: ['Google Reviews', 'Google Business Profile'],
+    // Words for the middle Fly Agent advert, matched to this article.
+    ad: {
+      kicker: 'Reviews keep coming',
+      title: 'Fly Agent drafts the reply. The hard ones wait for you.',
+      text: 'Fly Agent checks for new reviews every 15 minutes and drafts a reply in your tone. Replies to 1 and 2 star reviews wait for your yes.',
+    },
+    html: `
+<p><strong>Quick answer:</strong> You cannot delete a review yourself, even when it is plainly about another business. What you can do is report it to Google from your Business Profile, because Google's own policy says a review must be based on an experience at that specific place. Google usually takes several days to decide. Until then, post a short, calm reply so readers know the review is not about you.</p>
+<p>Below: what Google's policy says about a review like this, the steps to report it, how to follow the report and appeal once, what to reply in the meantime, and the quickest fix of all when you can reach the person who wrote it.</p>
+<h2>Is a review for the wrong business against Google's policy?</h2>
+<p>Going by Google's own wording, it can be. Two parts of its content policy for Maps apply.</p>
+<ul>
+<li><strong>Off-topic.</strong> Google says: "Only post content that is based on your experience or questions about experiences at a specific location."</li>
+<li><strong>Fake engagement.</strong> Google says contributions should reflect a genuine experience at a place or business, and it lists content "that is not based on a real experience or does not accurately represent the location or product in question" among the things it does not allow.</li>
+</ul>
+<p>A review that names another shop, describes a service you do not offer, or talks about a branch in another city fits those lines. A review that is simply harsh about your own shop does not. Google is direct about that too: only reviews that break its policies can be removed, it asks owners not to report a review just because they disagree with it, and it does not get involved in conflict between businesses and customers.</p>
+<h2>How to report the review</h2>
+<ol>
+<li>Go to your Business Profile, signed in to the Google account that manages it.</li>
+<li>Select <strong>Read reviews</strong>.</li>
+<li>Next to the review, select <strong>Report</strong>.</li>
+<li>Select the reason that fits best, then select <strong>Send report</strong>.</li>
+</ol>
+<p>Google says review evaluation typically takes several days. The review stays visible while Google decides. If you want the same steps with the screens described one by one, our guide on fly-social.com covers them: <a href="https://www.fly-social.com/guides/report-google-review" target="_blank" rel="noopener">Report a Google review</a>.</p>
+<h2>Follow the report, and appeal once</h2>
+<p>Google has a Reviews Management Tool where you can see what happened to a report. It shows one of three statuses.</p>
+<ul>
+<li><strong>Decision pending:</strong> the review is flagged but not evaluated yet.</li>
+<li><strong>Report reviewed, no policy violation:</strong> Google looked and found no violation.</li>
+<li><strong>Escalated, check your email for updates:</strong> an appeal has been escalated and the final decision comes by email.</li>
+</ul>
+<p>If Google finds no violation and you disagree, you can submit a one-time appeal from the same tool, for up to 10 reviews at a time. It is one appeal per review, so explain clearly why the review is about another business: the other business's name in the text, a service you do not offer, a date you were closed.</p>
+<h2>What to reply while you wait</h2>
+<p>A reply is worth writing even if the review is later removed, because everyone who reads your reviews this week will see it. Keep it short and calm, and do not share anyone's private details. Something like this works:</p>
+<p><em>"Thank you for taking the time to write. We could not match this visit to our records, and the details look like they describe another business. If we have that wrong, please call us and we will put it right."</em></p>
+<p>That tells the next reader what happened without arguing with the reviewer.</p>
+<h2>The quickest fix: ask the reviewer to move it</h2>
+<p>If the review is an honest mistake and you can reach the person, ask them to move it. Only the person who wrote a review can edit or delete it. Google's steps for them: open Google Maps, go to Menu, then Your contributions, then Reviews, select More next to the review, and choose Edit review or Delete review.</p>
+<h2>Where Fly Agent fits</h2>
+<p>This is the part we work on at ZoomLocal. Our own product, Fly Agent, checks your profile for new reviews every 15 minutes and drafts a reply in your tone. Replies to 1 and 2 star reviews wait for your yes, so a review like this one gets a calm answer and not a rushed one. Fly Agent does not report reviews to Google; only you can do that from your profile. You can try it free for 14 days.</p>
+<h2>Frequently asked questions</h2>
+<h3>Can I delete a Google review that was left for the wrong business?</h3>
+<p>No. Only the person who wrote a review can delete it. As the owner you can report it to Google from Read reviews on your Business Profile, and Google removes it if it breaks its content policies.</p>
+<h3>How long does Google take to remove a reported review?</h3>
+<p>Google says review evaluation typically takes several days. You can check the status of your report in the Reviews Management Tool, and the review stays visible until Google decides.</p>
+<h3>What if Google says the review does not violate its policy?</h3>
+<p>You can submit a one-time appeal from the Reviews Management Tool, for up to 10 reviews at a time. Google emails you the result. Each review can be appealed once, so give your full reasons the first time.</p>
+<h3>Galat business ka review mere Google profile par aa gaya, kaise hataye?</h3>
+<p>Aap khud review delete nahi kar sakte. Apna Business Profile kholiye, Read reviews mein us review ke paas Report dabaiye, sahi reason chuniye aur Send report kijiye. Google ko kuch din lagte hain. Tab tak ek chhota, shaant reply likh dijiye ki ye review kisi aur business ke baare mein lagta hai.</p>
+<p><em>Sources: Google Business Profile Help, <a href="https://support.google.com/business/answer/4596773" target="_blank" rel="noopener">Report inappropriate reviews on your Business Profile</a>; Maps User Generated Content Policy Help, <a href="https://support.google.com/contributionpolicy/answer/7400114" target="_blank" rel="noopener">Prohibited and restricted content</a>; Google Maps Help, <a href="https://support.google.com/maps/answer/6230175" target="_blank" rel="noopener">Add, edit, or delete Google Maps reviews and ratings</a>. Read 01 Dec 2026.</em></p>
+`,
+    faqs: [
+      {
+        q: 'Can I delete a Google review that was left for the wrong business?',
+        a: 'No. Only the person who wrote a review can delete it. As the owner you can report it to Google from Read reviews on your Business Profile, and Google removes it if it breaks its content policies.',
+      },
+      {
+        q: 'How long does Google take to remove a reported review?',
+        a: 'Google says review evaluation typically takes several days. You can check the status of your report in the Reviews Management Tool, and the review stays visible until Google decides.',
+      },
+      {
+        q: 'What if Google says the review does not violate its policy?',
+        a: 'You can submit a one-time appeal from the Reviews Management Tool, for up to 10 reviews at a time. Google emails you the result. Each review can be appealed once, so give your full reasons the first time.',
+      },
+      {
+        q: 'Galat business ka review mere Google profile par aa gaya, kaise hataye?',
+        a: 'Aap khud review delete nahi kar sakte. Apna Business Profile kholiye, Read reviews mein us review ke paas Report dabaiye, sahi reason chuniye aur Send report kijiye. Google ko kuch din lagte hain. Tab tak ek chhota, shaant reply likh dijiye ki ye review kisi aur business ke baare mein lagta hai.',
+      },
+    ],
+  },
+  {
     slug: 'google-business-temporarily-closed',
     title: 'Google Shows Your Business as Temporarily Closed? Why, and How to Reopen It',
     seoTitle: 'Business Showing Temporarily Closed on Google? How to Fix It (2026)',
