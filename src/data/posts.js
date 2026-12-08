@@ -3,6 +3,92 @@
 
 export const POSTS = [
   {
+    slug: 'delete-google-business-profile',
+    title: 'How to Delete Your Google Business Profile (and Why It May Still Show on Maps)',
+    seoTitle: 'How to Delete a Google Business Profile, and What Stays on Maps (2026)',
+    description:
+      'The steps to remove a Google Business Profile, who is allowed to do it, what gets wiped for good, why the business can still show on Maps, and what to do instead if you have shut, sold or moved.',
+    date: '2026-12-08',
+    author: 'ZoomLocal',
+    readingTime: '5 min',
+    tags: ['Google Business Profile', 'Google Maps'],
+    // Words for the middle Fly Agent advert, matched to this article.
+    ad: {
+      kicker: 'Deleting it because there is no time?',
+      title: 'Fly Agent can look after the profile instead.',
+      text: 'Fly Agent checks your Google profile every 4 hours, answers reviews the same day and plans a month of posts. Reviews of 2 stars or lower wait for your yes.',
+    },
+    html: `
+<p><strong>Quick answer:</strong> Sign in with the Google account that is the primary owner, open your Business Profile, select More, then Business Profile settings, then Remove Business Profile, then Remove profile content and managers. Select Continue, Remove and Done. That takes the profile out of your account. It does not promise that the business stops showing on Google Maps and Search, and Google says so on the same help page.</p>
+<p>So before you press Remove, read the next section. For most owners who have shut, sold or moved, there is a better option than deleting.</p>
+<h2>What deleting really does</h2>
+<p>Google's help page is clear about what happens, and three points matter.</p>
+<ul>
+<li><strong>The business can still show.</strong> Google says that removing all ownership and content from a profile does not guarantee that the business will not show up on Maps and Search. After removal it might still appear, unless Google considers it a business that is not eligible to be there.</li>
+<li><strong>Your own content is gone for good.</strong> Posts, photos, videos and review replies added by owners and managers are permanently removed. Google says that once the content is removed, it cannot be recovered or managed.</li>
+<li><strong>Customer reviews stay.</strong> Google says reviews and other content added by users remain. Deleting the profile does not wipe a bad review. It only removes your replies to it.</li>
+</ul>
+<p>In short, you lose control of the listing, and the listing may stay where it is.</p>
+<h2>Who is allowed to delete it</h2>
+<p>Only the primary owner can remove the profile content and managers. A new owner or manager must wait 7 days before they can do it. If you are a manager, or an owner who is not the primary one, you can only take yourself off the profile, which leaves it running for everyone else.</p>
+<h2>How to delete a Google Business Profile, step by step</h2>
+<ol>
+<li>Sign in to the Google account linked to the profile, and open your Business Profile. Searching your business name on Google, or "my business", opens it.</li>
+<li>Select <strong>More</strong> (the three dots), then <strong>Business Profile settings</strong>.</li>
+<li>Select <strong>Remove Business Profile</strong>, then <strong>Remove profile content and managers</strong>.</li>
+<li>If the business has shut, turn on <strong>Mark your business as permanently closed</strong>.</li>
+<li>Select <strong>Continue</strong>, then <strong>Remove</strong>, then <strong>Done</strong>.</li>
+</ol>
+<p>For several branches at once, open Business Profile Manager, select the profiles, then choose Actions, Remove businesses and Remove. Google says that if this gives an error, you remove content and managers for each profile one by one.</p>
+<h2>If you have shut the business for good</h2>
+<p>Use the switch in step 4. A profile marked permanently closed tells customers the truth, so nobody travels to a shut door. Google says a business marked closed does not vanish from Maps right away: it slowly disappears from search results and is then removed completely. Google gives no number of days for this.</p>
+<p>Closed only for a while? Do not delete anything. We explain the right setting in <a href="/blog/google-business-temporarily-closed">our post on the Temporarily closed label</a>.</p>
+<h2>If you sold the shop or handed it over</h2>
+<p>Do not delete. Deleting removes the photos, posts and replies that the next owner would want to keep. Google's own page points to the other route: transfer primary ownership to the new owner, and the content stays as it is. Customer reviews stay either way. The steps are in <a href="/blog/how-to-transfer-google-business-profile-ownership-without-losing-access">this post on transferring ownership</a>.</p>
+<h2>If you want the listing itself gone from Maps</h2>
+<p>This is a separate request, and Google allows it only in narrow cases. Google says a business can be removed from Google if it never existed or is not eligible to be on Google. Anyone signed in can ask, even without owning the profile:</p>
+<ol>
+<li>Open Google Maps and select the business.</li>
+<li>Select <strong>Suggest an edit</strong>, then <strong>Place is closed or not here</strong>.</li>
+<li>Pick the reason that fits, for example "Doesn't exist here", and select <strong>Submit</strong>.</li>
+</ol>
+<p>Google says you might get an email with the status and follow-up questions, and that the business is removed from Search and Maps if the request is approved. That route is not meant for a real, eligible shop that is still open.</p>
+<h2>Can you delete a profile and start over?</h2>
+<p>Deleting does not give you a clean slate. Customer reviews remain, and Google says that to manage the business again you must verify the profile again. Opening a second profile for the same shop is not a way around it either: Google's guidelines say not to create more than one profile for each location. We cover what goes wrong in <a href="/blog/multiple-profiles-backfire">this post on duplicate profiles</a>.</p>
+<p>If the real problem is wrong details, fix them in Edit profile. If it is a review that breaks Google's rules, report that review. Both are smaller steps than removing everything you have built.</p>
+<h2>Where Fly Agent fits</h2>
+<p>Many owners think of deleting the profile for a simple reason: nobody has the time to look after it. That is the job we built our own product, Fly Agent, for. It runs a full pass on your Google profile every 4 hours, schedules a month of posts, and answers reviews the same day, while reviews of 2 stars or lower always wait for your yes. We make it, so weigh that, and you can try it free for 14 days before you decide to remove a profile that still brings customers.</p>
+<h2>Frequently asked questions</h2>
+<h3>How do I permanently delete my Google Business Profile?</h3>
+<p>Sign in as the primary owner, open your Business Profile, select More, Business Profile settings, Remove Business Profile, then Remove profile content and managers, and confirm with Continue, Remove and Done. Posts, photos, videos and review replies from owners and managers are removed for good. Customer reviews stay.</p>
+<h3>Will my business disappear from Google Maps after I delete the profile?</h3>
+<p>Not always. Google says removing all ownership and content does not guarantee the business will not show on Maps and Search. If the business has shut, mark it permanently closed while removing it. Google says it then slowly disappears from search results and is removed completely.</p>
+<h3>Can I delete a Google Business Profile and start over?</h3>
+<p>You can remove it, but it is not a fresh start. Customer reviews remain with the place, and to manage the business again you must verify the profile again. Google's guidelines also say not to create more than one profile for each location.</p>
+<h3>Google Business Profile delete kaise kare?</h3>
+<p>Primary owner wale Google account se sign in kijiye, apna Business Profile kholiye, More (teen dots), phir Business Profile settings, phir Remove Business Profile, phir Remove profile content and managers chuniye. Continue, Remove aur Done dabaiye. Dhyan rahe: aapke posts, photos aur review replies hamesha ke liye hat jaate hain, lekin customers ke reviews rehte hain, aur business Maps par phir bhi dikh sakta hai.</p>
+<p><em>Sources: Google Business Profile Help, <a href="https://support.google.com/business/answer/4669092" target="_blank" rel="noopener">Remove a Business Profile from your Google Account</a>, <a href="https://support.google.com/business/answer/16043467" target="_blank" rel="noopener">Request removal of a Business Profile from Google Search and Maps</a> and <a href="https://support.google.com/business/answer/3038177" target="_blank" rel="noopener">Guidelines for representing your business on Google</a>. Read 08 Dec 2026.</em></p>
+`,
+    faqs: [
+      {
+        q: 'How do I permanently delete my Google Business Profile?',
+        a: 'Sign in as the primary owner, open your Business Profile, select More, Business Profile settings, Remove Business Profile, then Remove profile content and managers, and confirm with Continue, Remove and Done. Posts, photos, videos and review replies from owners and managers are removed for good. Customer reviews stay.',
+      },
+      {
+        q: 'Will my business disappear from Google Maps after I delete the profile?',
+        a: 'Not always. Google says removing all ownership and content does not guarantee the business will not show on Maps and Search. If the business has shut, mark it permanently closed while removing it. Google says it then slowly disappears from search results and is removed completely.',
+      },
+      {
+        q: 'Can I delete a Google Business Profile and start over?',
+        a: 'You can remove it, but it is not a fresh start. Customer reviews remain with the place, and to manage the business again you must verify the profile again. Google\'s guidelines also say not to create more than one profile for each location.',
+      },
+      {
+        q: 'Google Business Profile delete kaise kare?',
+        a: 'Primary owner wale Google account se sign in kijiye, apna Business Profile kholiye, More (teen dots), phir Business Profile settings, phir Remove Business Profile, phir Remove profile content and managers chuniye. Continue, Remove aur Done dabaiye. Dhyan rahe: aapke posts, photos aur review replies hamesha ke liye hat jaate hain, lekin customers ke reviews rehte hain, aur business Maps par phir bhi dikh sakta hai.',
+      },
+    ],
+  },
+  {
     slug: 'google-business-temporarily-closed',
     title: 'Google Shows Your Business as Temporarily Closed? Why, and How to Reopen It',
     seoTitle: 'Business Showing Temporarily Closed on Google? How to Fix It (2026)',
