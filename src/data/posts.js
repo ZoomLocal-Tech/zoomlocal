@@ -3,6 +3,86 @@
 
 export const POSTS = [
   {
+    slug: 'request-ownership-google-business-profile',
+    title: 'Someone Else Owns Your Google Business Profile? How to Request Ownership',
+    seoTitle: 'Someone Else Owns Your Google Business Profile? Get Access (2026)',
+    description:
+      'An agency, a past employee or a stranger controls your Google profile? How to request ownership, what happens in the 3 days after, and what to do next.',
+    date: '2026-12-03',
+    author: 'ZoomLocal',
+    readingTime: '5 min',
+    tags: ['Google Business Profile', 'Google Maps'],
+    // Words for the middle Fly Agent advert, matched to this article.
+    ad: {
+      kicker: 'Got your profile back?',
+      title: 'Fly Agent tells you when someone changes it.',
+      text: 'Fly Agent checks your Google profile every 4 hours. If someone outside changes your phone, website, name, description or hours, it tells you and puts them back.',
+    },
+    html: `
+<p><strong>Quick answer:</strong> If a verified profile for your business is owned by someone else, go to business.google.com/add, type your business name and address, and pick your business from the list. Google will say "Someone else may manage this Business Profile". Select Request Access, fill in the form and submit it. The current owner gets an email and has 3 days to respond. If they do not, Google may let you claim and verify the profile yourself.</p>
+<p>Below: the quick check to do first, the easier route when you know the current owner, the request itself step by step, and what each reply from Google means.</p>
+<h2>First, check you are not already the owner</h2>
+<p>Google's own tip: if you look up your profile and cannot find a "Claim this business" or "Own this business" button, you might already be the owner. Sign in with each Google account you have used for the business, search your business name, and see whether the owner's buttons appear. The profile may be sitting in an old Gmail account.</p>
+<h2>If you know the current owner, ask them to add you</h2>
+<p>This is the fastest route. The person who holds the profile can add you in a minute:</p>
+<ol>
+<li>They open the Business Profile, select <strong>More</strong> (the three dots), then <strong>Business Profile settings</strong>, then <strong>People and access</strong>.</li>
+<li>They select <strong>Add</strong>, enter your email address, choose <strong>Owner</strong> and select <strong>Invite</strong>.</li>
+<li>You accept the invite. Google says invited users become users right away.</li>
+</ol>
+<p>Being an owner is not the same as being the primary owner. A profile can have several owners but only one primary owner, and only the primary owner can hand that role over. Ask them to open People and access again, select your name, choose Edit next to Access, pick <strong>Primary owner</strong> and save. Google says to make sure primary ownership is transferred when a business changes hands, because this keeps all the business information, such as reviews, with the profile.</p>
+<p>One limit to know: a new owner or manager must wait 7 days before they can remove other users, delete the profile or change the primary owner. So the handover takes about a week, not an afternoon.</p>
+<h2>If you cannot reach them, request ownership from Google</h2>
+<p>For a shop, clinic or any business with a place customers visit:</p>
+<ol>
+<li>Go to <strong>business.google.com/add</strong>, signed in to the Google account you want to own the profile.</li>
+<li>Enter the name and address of your business.</li>
+<li>Choose your business from the list. You will see "Someone else may manage this Business Profile".</li>
+<li>Select <strong>Request Access</strong>.</li>
+<li>Fill out the form and select <strong>Submit</strong>.</li>
+</ol>
+<p>If you run a service-area business, one that goes to the customer and has no shop or office, Google asks you to contact its support and choose "Transfer ownership of listing" as the issue.</p>
+<h2>What happens after you send the request</h2>
+<p>You get a confirmation email. The current owner is told by email and has <strong>3 days</strong> to respond. You can check the status by signing in to your Business Profile or from the link in the confirmation email. Then one of three things happens:</p>
+<ul>
+<li><strong>Approved.</strong> You get an approval email and can manage the profile.</li>
+<li><strong>Denied.</strong> You get a rejection email. Google says you can still suggest an edit to the profile, and you can try to appeal the decision.</li>
+<li><strong>No reply after 3 days.</strong> You may get the option to claim the profile. Open the confirmation email, select View request, then Verify, and follow the steps to <a href="https://www.fly-social.com/guides/verify-google-business-profile" target="_blank" rel="noopener">verify your business</a>. Google is clear that this option is not always available.</li>
+</ul>
+<h2>Once you are in, tidy up who has access</h2>
+<p>Open People and access. It lists every owner and manager and every pending invite. Only owners can remove other people, and remember the 7 day wait for a new owner. When you remove someone, they get an email and can no longer change your business information, but the review replies and posts they wrote stay on the profile.</p>
+<h2>How to never lose the profile again</h2>
+<p>One habit avoids this problem. Google's page says each person should use their own Google account, so nobody shares a password, and you add them to the profile with a role:</p>
+<ul>
+<li><strong>Owner</strong> has full control: adding and removing people, and even deleting the profile.</li>
+<li><strong>Manager</strong> can do the daily work, such as editing details, replying to reviews and publishing posts, but cannot add or remove people or remove the profile.</li>
+</ul>
+<p>So keep yourself as primary owner, and give an agency or a staff member the Manager role. If they leave, you remove them and nothing else changes.</p>
+<p>One more thing: do not open a second profile for the same shop to get around an ownership problem. We explain why in <a href="/blog/multiple-profiles-backfire">this post on duplicate profiles</a>.</p>
+<h2>Where Fly Agent fits</h2>
+<p>Fly Agent is ZoomLocal's own product, so take this as our view and not a neutral pick. It connects through Google's own sign-in with the account that owns or manages the profile, so you never give anyone your password. After that it checks the profile every 4 hours. If someone outside changes your phone number, website, name, description or opening hours, it tells you and puts them back.</p>
+<p><em>Sources: Google Business Profile Help, <a href="https://support.google.com/business/answer/4566671" target="_blank" rel="noopener">Request ownership of a Business Profile</a>, <a href="https://support.google.com/business/answer/3403100" target="_blank" rel="noopener">Manage your Business Profile owners and managers</a> and <a href="https://support.google.com/business/answer/3415281" target="_blank" rel="noopener">Transfer primary ownership of a Business Profile</a>. Read 03 Dec 2026.</em></p>
+`,
+    faqs: [
+      {
+        q: 'How do I request ownership of a Google Business Profile?',
+        a: 'Go to business.google.com/add, enter your business name and address, choose your business from the list and select Request Access when Google says someone else may manage the profile. Fill out the form and submit it. The current owner is notified by email and has 3 days to respond.',
+      },
+      {
+        q: 'How long does a Google Business Profile ownership request take?',
+        a: 'The current owner has 3 days to respond. If the request is approved you get an email and can manage the profile. If nobody replies after 3 days, you may get the option to claim and verify the profile yourself, though Google says that option is not always available.',
+      },
+      {
+        q: 'What is the difference between an owner and a manager on Google Business Profile?',
+        a: 'An owner has full control, including adding and removing people and deleting the profile, and a profile has only one primary owner. A manager can edit details, reply to reviews and publish posts, but cannot add or remove people or remove the profile.',
+      },
+      {
+        q: 'Google Business Profile ka owner koi aur hai, wapas kaise le?',
+        a: 'business.google.com/add par jaiye, apne business ka naam aur address daliye, list se apna business chuniye aur Request Access par click kijiye. Form bharkar Submit kijiye. Abhi ke owner ko email jata hai aur unke paas jawab dene ke liye 3 din hote hain. Jawab na aaye to Google aapko profile claim aur verify karne ka option de sakta hai.',
+      },
+    ],
+  },
+  {
     slug: 'google-business-temporarily-closed',
     title: 'Google Shows Your Business as Temporarily Closed? Why, and How to Reopen It',
     seoTitle: 'Business Showing Temporarily Closed on Google? How to Fix It (2026)',
