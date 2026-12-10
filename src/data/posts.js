@@ -3,6 +3,89 @@
 
 export const POSTS = [
   {
+    slug: 'remove-book-online-button-google-business-profile',
+    title: 'A Book Online or Order Online Button You Never Added? How to Hide It on Your Google Profile',
+    seoTitle: 'Remove Book Online or Order Online From Google Business Profile (2026)',
+    description:
+      'A booking site or delivery app can appear on your Google Business Profile without you adding it. Where the switch is, what happens to existing bookings, and how to put your own link first.',
+    date: '2026-12-10',
+    author: 'ZoomLocal',
+    readingTime: '5 min',
+    tags: ['Google Business Profile', 'Bookings'],
+    // Words for the middle Fly Agent advert, matched to this article.
+    ad: {
+      kicker: 'Want your own Book button?',
+      title: 'Fly Agent makes the booking page and asks before it changes a link.',
+      text: 'For a business that takes appointments, Fly Agent makes a booking page from your opening hours and offers to put it behind the Book button on Google. If a link of yours is already there, it asks once and keeps yours if you say no.',
+    },
+    html: `
+<p><strong>Quick answer:</strong> A Book online, Reserve or Order online button can appear on your Google Business Profile because a booking site or delivery app, one of Google's third-party partners, listed itself there. You hide it from your own profile: open your Business Profile, select Booking or Food ordering, find the provider and switch it off, then confirm. A link you added yourself can be edited or removed directly.</p>
+<p>Below: why the button is there, the exact steps for bookings and for food ordering, what happens to bookings already made, and how to put your own link first.</p>
+<h2>Why a button you never added is on your profile</h2>
+<p>Google's help page on business links says it plainly: links to services like food ordering, appointments or reservations "can automatically appear on your Business Profile through third-party partners". For food ordering it adds that providers who state they have an authorized relationship with your business are listed on your profile automatically.</p>
+<p>So the button does not mean someone broke into your profile. A partner of Google has said it works with your business, and Google has shown it. That may be a service you signed up with long ago, or the booking software you use today. It may also be one you no longer want customers to use. Either way, the control sits with you.</p>
+<h2>How to hide a booking, appointment or reservation provider</h2>
+<ol>
+<li>Sign in to the Google account that manages the profile and search Google for your business name.</li>
+<li>Select <strong>Booking</strong>. In the Google Maps app, tap Edit profile, then Booking.</li>
+<li>Find the third-party provider in the list and turn off the switch next to it.</li>
+<li>Select <strong>Confirm</strong>.</li>
+</ol>
+<p>Google says existing customer bookings and reminders stay active, but new bookings through that provider stop. To show the provider again later, turn the switch back on.</p>
+<p>One note for restaurants: waitlists are controlled separately. If a provider handles both reservations and a waitlist, Google says turning it off under Waitlists does not turn it off under Bookings, and the other way round. Check both.</p>
+<h2>How to hide a food ordering provider</h2>
+<ol>
+<li>Open your Business Profile and select <strong>Food ordering</strong>.</li>
+<li>From the list, select the third-party provider.</li>
+<li>Select <strong>Show provider to customers</strong>.</li>
+<li>Turn off Show for pickup, Show for delivery, or both. Turning both off hides the provider completely.</li>
+<li>Select Save, then Confirm.</li>
+</ol>
+<p>Google says these updates typically publish on Search and Maps within a few hours, and you can turn them back on at any time. If you had turned food ordering off earlier, you will first see a setting called Accept orders on your profile; turn it on to manage each provider and link.</p>
+<h2>How to remove a link you added yourself</h2>
+<p>Your own links are simpler, because they are yours. Under Booking, a link you added can be edited or removed directly. Under Food ordering, select the link you added, choose Remove link, and confirm with Remove.</p>
+<h2>Do not want to hide it? Put your own link first</h2>
+<p>Sometimes the partner is useful and you only want customers to reach you first. Google allows up to 10 links for each kind of action, and lets you choose a favourite.</p>
+<ul>
+<li><strong>Bookings:</strong> select Booking, then Add link and paste the page where customers book with you. Then select Set preferred link and choose it. Google shows it at the top of your links as "Business preferred".</li>
+<li><strong>Food ordering:</strong> select a provider or link, choose Set as preferred, and turn on Preferred for pickup, Preferred for delivery, or both.</li>
+</ul>
+<h2>Older advice says "Remove Provider". Here is what changed</h2>
+<p>If you search for this, you will find steps that talk about a Remove Provider request and a wait of a few days. That is not wrong history. When we read Google's help page in October 2026, it said exactly that, and that a partner had to remove its link within 5 days of the request. When we read the same page on 10 Dec 2026, that wording was gone and the page described the switch instead.</p>
+<p>So if you cannot find Remove Provider on your profile, do not keep hunting for it. Look for the switch next to the provider. If there is no switch, or the provider shows again after you turned it off, our suggestion is to write to Google Business Profile support from the help page and tell the provider itself that you did not ask to be listed.</p>
+<h2>Where Fly Agent fits</h2>
+<p>This is the part we work on at ZoomLocal. Our own product, Fly Agent, looks after a Google Business Profile for a shop or clinic. For a business that takes appointments, it makes a booking page where customers pick a free time from your opening hours, and offers to put that page behind the Book button on Google. If a link of yours is already there, it asks once whether to swap it and keeps yours if you say no. You can try it free for 14 days.</p>
+<h2>Frequently asked questions</h2>
+<h3>How do I remove the Book online button from my Google Business Profile?</h3>
+<p>If a third-party provider put it there, you hide the provider. Open your Business Profile, select Booking (in the Google Maps app, Edit profile, then Booking), turn off the switch next to the provider and select Confirm. If the button opens a link you added yourself, edit or remove that link in the same place.</p>
+<h3>How do I remove Order online from my Google Business Profile?</h3>
+<p>Open your Business Profile and select Food ordering. Select the third-party provider, then Show provider to customers, turn off Show for pickup and Show for delivery, select Save and then Confirm. Google says updates typically publish on Search and Maps within a few hours. A link you added yourself has its own Remove link option.</p>
+<h3>Why is a booking site or delivery app on my Google profile when I never added it?</h3>
+<p>Google says links for food ordering, appointments and reservations can appear on a Business Profile automatically through third-party partners. For food ordering, its help page says providers who state they have an authorized relationship with your business are listed automatically. You control whether each one is shown.</p>
+<h3>Google profile par Book online ya Order online button kaise hataye?</h3>
+<p>Apna Business Profile kholiye. Booking ke liye Booking chuniye, provider ke saamne wala switch band kijiye aur Confirm dabaiye. Order online ke liye Food ordering chuniye, provider par tap kijiye, Show provider to customers mein pickup aur delivery dono band kijiye, phir Save aur Confirm. Jo link aapne khud daala tha, use wahin se seedha hata sakte hain.</p>
+<p><em>Sources: Google Business Profile Help, <a href="https://support.google.com/business/answer/6218037" target="_blank" rel="noopener">Manage your local business links</a>, <a href="https://support.google.com/business/answer/7475773" target="_blank" rel="noopener">Set up bookings through a provider</a> and <a href="https://support.google.com/business/answer/10842217" target="_blank" rel="noopener">Manage online ordering options</a>. Read 10 Dec 2026.</em></p>
+`,
+    faqs: [
+      {
+        q: 'How do I remove the Book online button from my Google Business Profile?',
+        a: 'If a third-party provider put it there, you hide the provider. Open your Business Profile, select Booking (in the Google Maps app, Edit profile, then Booking), turn off the switch next to the provider and select Confirm. If the button opens a link you added yourself, edit or remove that link in the same place.',
+      },
+      {
+        q: 'How do I remove Order online from my Google Business Profile?',
+        a: 'Open your Business Profile and select Food ordering. Select the third-party provider, then Show provider to customers, turn off Show for pickup and Show for delivery, select Save and then Confirm. Google says updates typically publish on Search and Maps within a few hours. A link you added yourself has its own Remove link option.',
+      },
+      {
+        q: 'Why is a booking site or delivery app on my Google profile when I never added it?',
+        a: 'Google says links for food ordering, appointments and reservations can appear on a Business Profile automatically through third-party partners. For food ordering, its help page says providers who state they have an authorized relationship with your business are listed automatically. You control whether each one is shown.',
+      },
+      {
+        q: 'Google profile par Book online ya Order online button kaise hataye?',
+        a: 'Apna Business Profile kholiye. Booking ke liye Booking chuniye, provider ke saamne wala switch band kijiye aur Confirm dabaiye. Order online ke liye Food ordering chuniye, provider par tap kijiye, Show provider to customers mein pickup aur delivery dono band kijiye, phir Save aur Confirm. Jo link aapne khud daala tha, use wahin se seedha hata sakte hain.',
+      },
+    ],
+  },
+  {
     slug: 'google-business-temporarily-closed',
     title: 'Google Shows Your Business as Temporarily Closed? Why, and How to Reopen It',
     seoTitle: 'Business Showing Temporarily Closed on Google? How to Fix It (2026)',
