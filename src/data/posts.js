@@ -3,6 +3,86 @@
 
 export const POSTS = [
   {
+    slug: 'how-long-google-business-profile-update',
+    title: 'How Long Does Google Take to Update Your Business Profile? Edits, Photos, Reviews and Verification',
+    seoTitle: 'How Long Does Google Take to Update a Business Profile? (2026)',
+    description:
+      'How long Google takes to update a Business Profile: edits, photos, reviews, replies, verification and appeals, each with the time Google\'s own pages give.',
+    date: '2026-12-15',
+    author: 'ZoomLocal',
+    readingTime: '4 min',
+    tags: ['Google Business Profile', 'Google Maps'],
+    // Words for the middle Fly Agent advert, matched to this article.
+    ad: {
+      kicker: 'Waiting on Google?',
+      title: 'Fly Agent shows which changes Google is still reviewing.',
+      text: 'A change Fly Agent sends stays marked as waiting for Google to approve it until Google shows it on your profile, so you always know what is live and what is not.',
+    },
+    html: `
+<p><strong>Quick answer:</strong> Most edits are reviewed within 10 minutes, and Google says some can take up to 30 days. Photos and videos can take 24 to 48 hours. Verification reviews take up to 5 business days. Even after an edit is accepted, Google says search results can take up to 3 days to show it.</p>
+<p>Below is each kind of change with the time Google itself gives for it, and what to do while you wait. Every number here is from Google's own help pages, linked at the end.</p>
+<h2>Edits to your details: hours, address, name, phone</h2>
+<p>Google reviews every edit before it goes live. Its help page says edits usually take up to 10 minutes to review, but sometimes it can take up to 30 days. While you wait, the detail shows one of three labels in Edit profile:</p>
+<ul>
+<li><strong>Pending:</strong> still under review.</li>
+<li><strong>Accepted:</strong> the new detail now shows on your profile.</li>
+<li><strong>Not approved:</strong> Google could not confirm the change is accurate. You might be able to appeal.</li>
+</ul>
+<p>There is a second wait that people miss. Google says that when you edit your business info, changes can take up to 3 days to appear in search results. So an edit can be Accepted and still look old on Google Search for a short while.</p>
+<h2>Photos and videos</h2>
+<p>Google says it can take up to 24 to 48 hours before your photos and videos show on your Business Profile. If you added photos this morning and cannot see them, that is normal for the first two days.</p>
+<h2>New reviews from customers</h2>
+<p>A review does not always appear the moment a customer posts it. Google says reviews are checked to make sure they follow its policies, and that in some cases this might take a few days. If you recently merged two profiles, Google says the reviews from both can also take a few days to show.</p>
+<h2>Your replies to reviews</h2>
+<p>Your reply is checked as well. Google says replies usually take up to 10 minutes to review, but sometimes a review can take up to 30 days. Once approved, the reply shows under the customer's review and the customer is notified.</p>
+<h2>A review you reported</h2>
+<p>If you report a review that breaks Google's policy, Google says the evaluation typically takes several days. The review stays up in the meantime. You can follow the report in Google's Reviews Management Tool.</p>
+<h2>Verification</h2>
+<p>After you complete the verification steps, Google says its review takes up to 5 business days, and on rare occasions longer. If Google sends you a code by post, it says most codes arrive within 14 days, and a code expires after 30 days. One more rule from the same page: do not edit your business name, address or category while a code is on its way, because the code will then stop working.</p>
+<h2>An appeal</h2>
+<p>If you appeal a suspended profile or a rejected edit, Google says appeal reviews and decisions can take up to 5 business days. It also says not to submit more than one appeal for the same issue before you get a decision.</p>
+<h2>A change someone else suggested</h2>
+<p>Google can also change your profile from suggestions sent by the public. When a suggested edit needs your review, Google says you have 4 days to accept or reject it. If you do not respond in those 4 days, Google may publish the update by itself if other public information, such as your website, supports it. So this is the one clock where waiting works against you.</p>
+<h2>What to do while an edit is pending</h2>
+<ul>
+<li><strong>Check the label, not the search page.</strong> Open Edit profile and read whether the detail says Pending, Accepted or Not approved. Search results can lag by up to 3 days.</li>
+<li><strong>Give it the time Google states.</strong> An edit that has been Pending for an hour is inside Google's normal range, and so is one that has been Pending for a week.</li>
+<li><strong>If it says Not approved, fix the edit.</strong> Check it against Google's guidelines, for example the business name exactly as on your signboard, then save again.</li>
+<li><strong>Do not make a second profile.</strong> Google says not to create a new Business Profile for the same business.</li>
+</ul>
+<h2>Where Fly Agent fits</h2>
+<p>This is the part we work on at ZoomLocal. Our own product, Fly Agent, makes changes on your Google profile for you, and Google reviews those changes the same way it reviews yours. So Fly Agent does not call a change done just because it was sent. Until Google shows the change, it stays marked as sent to Google and waiting for Google to approve it, and you can see how many of its edits are still waiting and how many are live. You can try it free for 14 days.</p>
+<h2>Frequently asked questions</h2>
+<h3>How long does Google take to update business hours or an address?</h3>
+<p>Google says edits to a verified profile usually take up to 10 minutes to review, and sometimes up to 30 days. Until then the edit shows as Pending. After it is accepted, Google says search results can take up to 3 days to show the change.</p>
+<h3>How long does Google take to verify a business?</h3>
+<p>Google says verification reviews take up to 5 business days after you finish the steps, and on rare occasions longer. If you verify by postcard, Google says most codes arrive within 14 days, and a code expires after 30 days.</p>
+<h3>How long does a Google review take to show up?</h3>
+<p>Google checks each review against its policies, and says that in some cases this might take a few days, which can delay the review appearing on your profile. Your reply to a review is checked too, usually within 10 minutes and sometimes for up to 30 days.</p>
+<h3>Google Business Profile update hone mein kitna time lagta hai?</h3>
+<p>Google ke mutabik edit ka review aam taur par 10 minute tak mein ho jaata hai, kabhi kabhi 30 din tak lagte hain. Tab tak edit Pending dikhta hai. Photo aur video dikhne mein 24 se 48 ghante lag sakte hain, aur verification ke review mein 5 business days tak. Search results mein badlav dikhne mein 3 din tak lag sakte hain.</p>
+<p><em>Sources: Google Business Profile Help, <a href="https://support.google.com/business/answer/3038311" target="_blank" rel="noopener">Understand what happens to your Business Profile edits</a>, <a href="https://support.google.com/business/answer/145585" target="_blank" rel="noopener">Find your business on Google</a>, <a href="https://support.google.com/business/answer/6103862" target="_blank" rel="noopener">Manage your Business Profile photos and videos</a>, <a href="https://support.google.com/business/answer/10313341" target="_blank" rel="noopener">About missing or delayed reviews</a>, <a href="https://support.google.com/business/answer/3474050" target="_blank" rel="noopener">Manage customer reviews</a>, <a href="https://support.google.com/business/answer/4596773" target="_blank" rel="noopener">Report inappropriate reviews</a>, <a href="https://support.google.com/business/answer/7107242" target="_blank" rel="noopener">Verify your business on Google</a>, <a href="https://support.google.com/business/answer/13597551" target="_blank" rel="noopener">Appeal Business Profile content and profile restrictions</a> and <a href="https://support.google.com/business/answer/3480441" target="_blank" rel="noopener">Understand Google updates on your Business Profile</a>. Read 15 Dec 2026.</em></p>
+`,
+    faqs: [
+      {
+        q: 'How long does Google take to update business hours or an address?',
+        a: 'Google says edits to a verified profile usually take up to 10 minutes to review, and sometimes up to 30 days. Until then the edit shows as Pending. After it is accepted, Google says search results can take up to 3 days to show the change.',
+      },
+      {
+        q: 'How long does Google take to verify a business?',
+        a: 'Google says verification reviews take up to 5 business days after you finish the steps, and on rare occasions longer. If you verify by postcard, Google says most codes arrive within 14 days, and a code expires after 30 days.',
+      },
+      {
+        q: 'How long does a Google review take to show up?',
+        a: 'Google checks each review against its policies, and says that in some cases this might take a few days, which can delay the review appearing on your profile. Your reply to a review is checked too, usually within 10 minutes and sometimes for up to 30 days.',
+      },
+      {
+        q: 'Google Business Profile update hone mein kitna time lagta hai?',
+        a: 'Google ke mutabik edit ka review aam taur par 10 minute tak mein ho jaata hai, kabhi kabhi 30 din tak lagte hain. Tab tak edit Pending dikhta hai. Photo aur video dikhne mein 24 se 48 ghante lag sakte hain, aur verification ke review mein 5 business days tak. Search results mein badlav dikhne mein 3 din tak lag sakte hain.',
+      },
+    ],
+  },
+  {
     slug: 'google-business-temporarily-closed',
     title: 'Google Shows Your Business as Temporarily Closed? Why, and How to Reopen It',
     seoTitle: 'Business Showing Temporarily Closed on Google? How to Fix It (2026)',
