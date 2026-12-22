@@ -3,6 +3,78 @@
 
 export const POSTS = [
   {
+    slug: 'ai-replies-google-reviews',
+    title: "Can AI Write Your Google Review Replies? What Google's Rules Actually Say",
+    seoTitle: 'Can I Use AI to Reply to Google Reviews? What Google Allows (2026)',
+    description:
+      "Google's review pages do not ban AI-written replies. They check the reply itself. What Google allows, what an AI draft gets wrong, and how to check one before posting.",
+    date: '2026-12-22',
+    author: 'ZoomLocal',
+    readingTime: '4 min',
+    tags: ['Google Reviews', 'Google Business Profile'],
+    ad: {
+      kicker: 'Tired of writing replies?',
+      title: 'Fly Agent drafts every reply in your tone.',
+      text: 'Fly Agent checks for new reviews every 15 minutes and drafts a reply to each one. Replies to 1 and 2 star reviews always wait for your yes.',
+    },
+    html: `
+<p><strong>Quick answer:</strong> Yes, you can use AI to help write replies to your Google reviews. Google's help pages on reviews, read on 22 Dec 2026, say nothing for or against AI-written replies. What Google looks at is the reply itself: it must follow Google's content rules, and if a reply is not approved, Google asks you to edit it. So the real question is not "AI or not", it is "would I sign this reply?"</p>
+<p>Below: what Google's rules do say, where an AI draft usually goes wrong, and a two-minute check before you post one.</p>
+<h2>What Google's rules say about replies</h2>
+<ul>
+<li><strong>Only a verified business can reply.</strong> Google says you must verify your business before you can reply to reviews.</li>
+<li><strong>Google checks every reply.</strong> You select Reply next to a review, write it and post it. Google says that if your reply is not approved to be posted, you will be asked to edit it.</li>
+<li><strong>Contact details are allowed.</strong> Google's content policy says businesses may share contact information such as a phone number, email or social media handle. That makes "call us on this number" fine in a reply.</li>
+<li><strong>Nothing in return for reviews.</strong> The same policy says businesses must not offer payment, discounts or free goods in exchange for posting a review, changing it or removing a bad one. An AI tool that writes "we'll give you a discount if you update your review" has just broken the rule for you.</li>
+</ul>
+<h2>Where AI replies usually go wrong</h2>
+<p>An AI tool does not know what happened in your shop. Left alone, it tends to do three things a customer notices at once:</p>
+<ol>
+<li><strong>Sound the same every time.</strong> Ten replies that all start "Thank you for your valuable feedback!" read like nobody is there.</li>
+<li><strong>Guess facts.</strong> It may apologise for a "long wait" the customer never mentioned, or thank them for a dish they did not order.</li>
+<li><strong>Promise things you did not decide.</strong> Refunds, free visits or discounts in a reply are your call, and offers tied to reviews break Google's rules.</li>
+</ol>
+<h2>A two-minute check before you post an AI draft</h2>
+<ol>
+<li><strong>Their name and one real detail.</strong> Use the reviewer's name and mention the one thing they actually wrote about.</li>
+<li><strong>No private details.</strong> Nothing about their bill, order, treatment or health in public.</li>
+<li><strong>No offers in return for the review.</strong> Not in the reply, not hinted.</li>
+<li><strong>A way to reach you on bad reviews.</strong> A phone number or the manager's name moves the talk off the public page.</li>
+<li><strong>Read it out loud once.</strong> If it does not sound like you, change it.</li>
+</ol>
+<h2>How we do it at ZoomLocal</h2>
+<p>This is the part our own product, Fly Agent, handles. It checks for new reviews every 15 minutes and drafts a reply to each one in your tone. On its hands-off settings, replies to 3 stars or more go out on their own, while every 1 or 2 star reply waits for your yes, because those are the ones where your judgement matters most. You stay the one who decides what your business says in public.</p>
+<h2>FAQs</h2>
+<h3>Can I use ChatGPT to reply to Google reviews?</h3>
+<p>Google's review help pages do not forbid it. Google checks the reply, not the tool you used, so read every draft before posting: correct name, a real detail from the review, no private details and no offers in return for the review.</p>
+<h3>Does Google penalise AI-written review replies?</h3>
+<p>Google's help pages do not mention any penalty for AI-written replies. A reply that breaks Google's content rules is not approved, and Google asks you to edit it.</p>
+<h3>Can I put my phone number in a review reply?</h3>
+<p>Yes. Google's content policy says businesses may post contact information such as a phone number, email or social media handle.</p>
+<h3>Google review ka reply AI se likhna theek hai?</h3>
+<p>Haan, Google ke review wale help pages AI se likhe reply ko mana nahi karte. Google reply ko check karta hai, tool ko nahi. Bas post karne se pehle padh lijiye: customer ka naam, review ki ek asli baat, koi private detail nahi, aur review ke badle koi discount ya offer nahi.</p>
+<p><em>Sources: Google Business Profile Help, <a href="https://support.google.com/business/answer/3474050" target="_blank" rel="noopener">Manage customer reviews</a>; Maps User Generated Content Policy, <a href="https://support.google.com/contributionpolicy/answer/7400114" target="_blank" rel="noopener">Prohibited and restricted content</a>. Read 22 Dec 2026.</em></p>
+`,
+    faqs: [
+      {
+        q: 'Can I use ChatGPT to reply to Google reviews?',
+        a: "Google's review help pages do not forbid it. Google checks the reply, not the tool you used, so read every draft before posting: correct name, a real detail from the review, no private details and no offers in return for the review.",
+      },
+      {
+        q: 'Does Google penalise AI-written review replies?',
+        a: "Google's help pages do not mention any penalty for AI-written replies. A reply that breaks Google's content rules is not approved, and Google asks you to edit it.",
+      },
+      {
+        q: 'Can I put my phone number in a review reply?',
+        a: "Yes. Google's content policy says businesses may post contact information such as a phone number, email or social media handle.",
+      },
+      {
+        q: 'Google review ka reply AI se likhna theek hai?',
+        a: 'Haan, Google ke review wale help pages AI se likhe reply ko mana nahi karte. Google reply ko check karta hai, tool ko nahi. Bas post karne se pehle padh lijiye: customer ka naam, review ki ek asli baat, koi private detail nahi, aur review ke badle koi discount ya offer nahi.',
+      },
+    ],
+  },
+  {
     slug: 'google-business-temporarily-closed',
     title: 'Google Shows Your Business as Temporarily Closed? Why, and How to Reopen It',
     seoTitle: 'Business Showing Temporarily Closed on Google? How to Fix It (2026)',
