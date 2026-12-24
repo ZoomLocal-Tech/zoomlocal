@@ -137,7 +137,7 @@ watch(() => route.params.slug, loadWidget)
 </script>
 
 <template>
-  <div class="relative overflow-hidden pt-28 pb-24">
+  <div class="relative overflow-hidden pt-20 pb-24 sm:pt-28">
     <!-- ambient background -->
     <div aria-hidden class="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-b from-brand-50/70 via-transparent to-transparent" />
     <div aria-hidden class="pointer-events-none absolute -top-24 right-[-6rem] -z-10 h-80 w-80 rounded-full blur-3xl animate-blob" :style="{ background: cat.color + '22' }" />
@@ -151,18 +151,21 @@ watch(() => route.params.slug, loadWidget)
             <ArrowLeft class="h-4 w-4 transition-transform group-hover:-translate-x-0.5" /> All free tools
           </RouterLink>
 
-          <div class="mt-5 flex justify-center">
+          <div class="mt-5 hidden justify-center sm:flex">
             <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wide" :style="{ color: cat.color, background: cat.color + '16' }">
               <component :is="cat.icon" class="h-3.5 w-3.5" /> {{ cat.label }}
             </span>
           </div>
 
-          <h1 class="mt-4 text-4xl font-black leading-tight text-ink md:text-5xl">{{ tool.name }}</h1>
-          <p class="mt-3 text-lg font-semibold" :style="{ color: cat.color }">{{ tool.tagline }}</p>
-          <p class="mt-3 text-lg leading-relaxed text-slate-600">{{ tool.description }}</p>
+          <h1 class="mt-3 text-3xl font-black leading-tight text-ink sm:mt-4 sm:text-4xl md:text-5xl">{{ tool.name }}</h1>
+          <p class="mt-2 text-base font-semibold sm:mt-3 sm:text-lg" :style="{ color: cat.color }">{{ tool.tagline }}</p>
+          <p class="mt-3 hidden text-lg leading-relaxed text-slate-600 sm:block">{{ tool.description }}</p>
+
+          <!-- phones: the trust line in one row, so the tool itself opens on the first screen -->
+          <p class="mt-2 text-[13px] font-semibold text-slate-500 sm:hidden">Free to run, no signup, results in seconds</p>
 
           <!-- trust pills -->
-          <div class="mt-6 flex flex-wrap items-center justify-center gap-2.5">
+          <div class="mt-6 hidden flex-wrap items-center justify-center gap-2.5 sm:flex">
             <span class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-[13px] font-semibold text-slate-600 shadow-sm"><Zap class="h-4 w-4 text-accent-500" /> Free to run</span>
             <span class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-[13px] font-semibold text-slate-600 shadow-sm"><ShieldCheck class="h-4 w-4 text-brand-500" /> No signup</span>
             <span class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-[13px] font-semibold text-slate-600 shadow-sm"><Clock class="h-4 w-4 text-violet-500" /> Results in seconds</span>
@@ -170,7 +173,7 @@ watch(() => route.params.slug, loadWidget)
         </div>
 
         <!-- ===== live embed in a clean, minimal frame ===== -->
-        <div v-if="src" class="relative mx-auto mt-12 max-w-4xl" v-reveal>
+        <div v-if="src" class="relative mx-auto mt-6 max-w-4xl sm:mt-12" v-reveal>
           <div aria-hidden class="absolute -inset-4 -z-10 rounded-[32px] opacity-50 blur-3xl" :style="{ background: `linear-gradient(120deg, ${cat.color}22, #16b67c1f)` }" />
           <div class="overflow-hidden rounded-[24px] bg-white p-1.5 shadow-card ring-1 ring-slate-200/70">
             <!-- slim category accent + live status -->
@@ -182,8 +185,8 @@ watch(() => route.params.slug, loadWidget)
             </div>
             <!-- the actual tool -->
             <iframe ref="iframeRef" :src="src" title="Free tool"
-              class="rounded-2xl"
-              style="width:100%;height:800px;border:none;display:block;background:#fff;" allow="clipboard-write; autoplay" />
+              class="h-[520px] rounded-2xl sm:h-[800px]"
+              style="width:100%;border:none;display:block;background:#fff;" allow="clipboard-write; autoplay" />
           </div>
           <p class="mt-3 text-center text-sm text-slate-500">
             <Sparkles class="-mt-0.5 inline h-4 w-4" :style="{ color: cat.color }" /> This is the real, working tool — running live on ZoomLocal.
@@ -191,7 +194,7 @@ watch(() => route.params.slug, loadWidget)
         </div>
 
         <!-- ===== healthcare self-test widget (external script) ===== -->
-        <div v-else-if="widget" class="relative mx-auto mt-12 max-w-4xl" v-reveal>
+        <div v-else-if="widget" class="relative mx-auto mt-6 max-w-4xl sm:mt-12" v-reveal>
           <div aria-hidden class="absolute -inset-4 -z-10 rounded-[32px] opacity-50 blur-3xl" :style="{ background: `linear-gradient(120deg, ${cat.color}22, #16b67c1f)` }" />
           <div class="overflow-hidden rounded-[24px] bg-white p-3 shadow-card ring-1 ring-slate-200/70 md:p-4">
             <div class="flex items-center justify-between px-1 pb-2">
