@@ -1,6 +1,7 @@
 // ZoomLocal agency embed config (fly-social white-label).
 export const EMBED_AGENCY_SLUG = 'manu-mani-leads-2'
-export const EMBED_ORIGIN = 'https://www.fly-social.com'
+// VITE_EMBED_ORIGIN is only for trying a local copy of the tools; the live build has no such value.
+export const EMBED_ORIGIN = import.meta.env.VITE_EMBED_ORIGIN || 'https://www.fly-social.com'
 
 // Only these tools have a live embed enabled on the agency account. Other
 // tools keep their SEO page + "talk to us" call to action until enabled.
@@ -28,5 +29,6 @@ export function embedUrl(toolSlug) {
   if (!EMBED_ENABLED.has(toolSlug)) return ''
   const slug = EMBED_SLUG_OVERRIDES[toolSlug] || EMBED_AGENCY_SLUG
   if (!slug) return ''
-  return `${EMBED_ORIGIN}/embed/${slug}/${toolSlug}`
+  // layout=compact: on phones the tool skips its own heading (this page already has one) and opens on its first field.
+  return `${EMBED_ORIGIN}/embed/${slug}/${toolSlug}?layout=compact`
 }
