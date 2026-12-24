@@ -3,6 +3,87 @@
 
 export const POSTS = [
   {
+    slug: 'google-business-profile-category',
+    title: 'Which Category Should You Pick on Google? How to Choose and Change Your Business Category',
+    seoTitle: 'Google Business Profile Category: How to Choose and Change It (2026)',
+    description:
+      'Your category decides which searches your shop or clinic can show up for. How to pick the right primary category, when to add more, and how to change it without trouble.',
+    date: '2026-12-24',
+    author: 'ZoomLocal',
+    readingTime: '5 min',
+    tags: ['Google Business Profile', 'Google Maps'],
+    // Words for the middle Fly Agent advert, matched to this article.
+    ad: {
+      kicker: 'Someone changed your category?',
+      title: 'Fly Agent tells you when it happens.',
+      text: 'Fly Agent keeps watch on your Google profile, including your main and extra categories, and tells you when something changes that you did not do.',
+    },
+    html: `
+<p><strong>Quick answer:</strong> Pick the most specific category from Google's list that completes the sentence "This business is a ...". That is your primary category. Add a few extra categories only for real parts of your business, never for every product or service. To change it, open your Business Profile, select Edit profile, then Edit next to Business category, pick from the list and Save. Google says a category change can ask you to verify your business again, so change it only when it is really wrong.</p>
+<p>Below: why the category matters so much, how to choose it, the mistakes Google tells owners to avoid, and the steps to change it.</p>
+<h2>Why your category matters</h2>
+<p>Google says it plainly: the categories you select affect your local ranking on Google. Your category tells Google what you do, so it decides which searches you can show up for. Google's own example is a primary category of "Pizza restaurant", which may show that business when someone searches for restaurants, Italian restaurants or pizza.</p>
+<p>The category also unlocks features. Google says restaurants can add links for online orders, reservations and menus, and add menu items. Health and beauty businesses can add a booking button and a list of services. So a wrong category can hide buttons your customers would use.</p>
+<h2>How to choose your primary category</h2>
+<ul>
+<li><strong>Be specific.</strong> Google's example: choose "Nail salon", not "Salon". Start typing in the category box and pick the closest match from the list that shows up.</li>
+<li><strong>Use the "is a" test.</strong> Google asks you to pick categories that complete "This business IS a", not "This business HAS a". A motel with a pool is a motel. It is not a swimming pool.</li>
+<li><strong>Go general only when you must.</strong> If the specific category is not on the list, pick a more general one. You cannot create your own category.</li>
+<li><strong>Do not stack the general ones.</strong> Google says a specific category already includes the general ones behind it. Its example is "Golf Resort", which Google treats as also covering resort hotel, hotel and golf course, so you can skip those.</li>
+</ul>
+<h2>When to add extra categories</h2>
+<p>Extra categories are for real departments of your business. Google's example is a grocery store with a bakery and a deli: primary category "Grocery store", then "Bakery" and "Deli" as extra categories. Use as few as it takes to describe your core business.</p>
+<p>One rule trips up many owners. If a counter inside your shop is run by someone else, it is a separate business. Google's example is a health club with a cafe that is run independently: the club should not add "Cafe". The cafe needs its own Business Profile.</p>
+<h2>Mistakes Google tells you to avoid</h2>
+<ul>
+<li>Using categories as keywords, or to describe features like parking or free delivery.</li>
+<li>Adding a category for every product or service you sell. Your services list is the place for those.</li>
+<li>Adding categories of a business next door, or one that sits inside yours.</li>
+<li>Giving branches different categories. Google says all locations that provide the same service must share the same category.</li>
+</ul>
+<h2>How to change your business category</h2>
+<ol>
+<li>Open your Business Profile on Google Search or Maps, signed in to the Google account that manages it.</li>
+<li>Select <strong>Edit profile</strong>.</li>
+<li>Next to <strong>Business category</strong>, select Edit.</li>
+<li>In the <strong>Primary category</strong> box, type your category and pick it from the list.</li>
+<li>To add more, select <strong>Add another category</strong> and pick from the list. To drop one, select Remove next to it.</li>
+<li>Select <strong>Save</strong>.</li>
+</ol>
+<p>Before you save, know this: Google says that adding or editing a category might mean you are asked to verify your business again. So decide once, change it once, and avoid trying a new category every week to see what ranks.</p>
+<h2>Where Fly Agent fits</h2>
+<p>This is the part we work on at ZoomLocal. Our own product, Fly Agent, keeps watch on your Google Business Profile, including your main and extra categories, and tells you when one of them changes and you did not change it. That way a wrong category does not sit on your profile for weeks before anyone notices. You can try it free for 14 days.</p>
+<h2>Frequently asked questions</h2>
+<h3>How do I choose the right category for my business on Google?</h3>
+<p>Pick the most specific category from Google's list that completes "This business is a ...". If no specific one fits, choose a more general one. You cannot create your own category. Add extra categories only for real departments of your business.</p>
+<h3>How do I change my primary category on Google Business Profile?</h3>
+<p>Open your Business Profile, select Edit profile, then Edit next to Business category. Type a new category in the Primary category box, pick it from the list and select Save. Google says this can ask you to verify your business again.</p>
+<h3>How many categories should I add?</h3>
+<p>As few as it takes to describe your core business. Google says not to add a category for every product or service, and not to use categories as keywords. Your services list is the place for the details.</p>
+<h3>Google par apni dukaan ki category kaise badlein?</h3>
+<p>Apna Business Profile kholiye, Edit profile chuniye, phir Business category ke saamne Edit dabaiye. Primary category box mein nayi category likhiye, list se chuniye aur Save kijiye. Dhyan rahe, Google category badalne par dobara verification maang sakta hai.</p>
+<p><em>Sources: Google Business Profile Help, <a href="https://support.google.com/business/answer/7249669" target="_blank" rel="noopener">Manage your business category</a> and <a href="https://support.google.com/business/answer/3038177" target="_blank" rel="noopener">Guidelines for representing your business on Google</a>.</em></p>
+`,
+    faqs: [
+      {
+        q: 'How do I choose the right category for my business on Google?',
+        a: 'Pick the most specific category from Google\'s list that completes "This business is a ...". If no specific one fits, choose a more general one. You cannot create your own category. Add extra categories only for real departments of your business.',
+      },
+      {
+        q: 'How do I change my primary category on Google Business Profile?',
+        a: 'Open your Business Profile, select Edit profile, then Edit next to Business category. Type a new category in the Primary category box, pick it from the list and select Save. Google says this can ask you to verify your business again.',
+      },
+      {
+        q: 'How many categories should I add?',
+        a: 'As few as it takes to describe your core business. Google says not to add a category for every product or service, and not to use categories as keywords. Your services list is the place for the details.',
+      },
+      {
+        q: 'Google par apni dukaan ki category kaise badlein?',
+        a: 'Apna Business Profile kholiye, Edit profile chuniye, phir Business category ke saamne Edit dabaiye. Primary category box mein nayi category likhiye, list se chuniye aur Save kijiye. Dhyan rahe, Google category badalne par dobara verification maang sakta hai.',
+      },
+    ],
+  },
+  {
     slug: 'google-business-temporarily-closed',
     title: 'Google Shows Your Business as Temporarily Closed? Why, and How to Reopen It',
     seoTitle: 'Business Showing Temporarily Closed on Google? How to Fix It (2026)',
